@@ -1,20 +1,44 @@
-<<<<<<< HEAD
-# React + Vite
+# Nimble Gravity Challenge
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación en React creada con Vite que consume una API para:
 
-Currently, two official plugins are available:
+- Obtener los datos de la candidata
+- Listar los puestos disponibles
+- Aplicar a un puesto enviando la URL de un repositorio de GitHub
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tecnologías usadas
 
-## React Compiler
+- React
+- Vite
+- JavaScript
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+## Estructura del proyecto
 
-## Expanding the ESLint configuration
+src/
+- api/ → llamadas a la API y rutas
+- components/ → componentes JobList y JobItem
+- App.jsx → lógica principal
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# nimbleGravityChallenge-
->>>>>>> 9883f7d2c220f00fdbe22ea17c0fedffad17e86e
+## Cómo ejecutar el proyecto
+
+1. Instalar dependencias
+
+npm install
+
+2. Crear archivo `.env` en la raíz del proyecto
+
+VITE_BA8E_URL=URL_BASE_DE_LA_API  
+VITE_CANDIDATE_EMAIL=tu_email@gmail.com
+
+3. Ejecutar el proyecto
+
+npm run dev
+
+## Notas
+
+- La lógica de la API está separada de los componentes para mantener el código ordenado.
+- El proyecto está dividido en componentes para facilitar su mantenimiento.
+
+---
+
+Proyecto realizado como parte de un challenge técnico.

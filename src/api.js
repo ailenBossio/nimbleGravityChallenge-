@@ -13,23 +13,22 @@ async function httpJson(url, options) {
     return data;
 }
 
-// Step 2: candidata por email (GET)
+
 export function getCandidateByEmail(email) {
-    // OJO: el endpoint exacto lo copiás de la consigna.
-    // Acá te dejo la forma típica:
-    const url = `${BASE}/api/candidate/get?email=${encodeURIComponent(email)}`;
+
+    const url = `${BASE}/api/candidate/get-by-email?email=${encodeURIComponent(email)}`;
     return httpJson(url);
 }
 
-// Step 3: lista de posiciones (GET)
+
 export function getJobs() {
-    const url = `${BASE}/api/jobs/get`;
+    const url = `${BASE}/api/jobs/get-list`;
     return httpJson(url);
 }
 
-// Step 5: aplicar (POST)
+
 export function applyToJob(payload) {
-    const url = `${BASE}/api/candidate/apply`;
+    const url = `${BASE}/api/candidate/apply-to-job`;
     return httpJson(url, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
